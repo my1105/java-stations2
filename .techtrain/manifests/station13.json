@@ -1,0 +1,13 @@
+{
+  "name": "Station 13",
+  "id": 800,
+  "prepare": [],
+  "tests": [
+    {
+      "type": "junit-compat",
+      "command": "node internal/runner.js 13",
+      "shell": true,
+      "reportFile": "internal/station13/target/surefire-reports/TEST-Test13.xml"
+    }
+  ]
+}
